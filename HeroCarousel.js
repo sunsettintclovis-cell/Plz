@@ -1,0 +1,1 @@
+export default function HeroCarousel(){return <div style={{height:'50vh',background:'#333',color:'#fff',display:'flex',alignItems:'center',justifyContent:'center'}}>Hero Slideshow Placeholder</div>}
